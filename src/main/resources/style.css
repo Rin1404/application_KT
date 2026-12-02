@@ -1,0 +1,155 @@
+.root-pane {
+    -fx-background-color: #0F172A;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.header-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #38BDF8;
+}
+
+.header-sub, .muted-text {
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #94A3B8;
+}
+
+.footer-text {
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #64748B;
+}
+
+.card-dark {
+    -fx-background-color: #0F172A;
+    -fx-border-color: #334155;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.text-area {
+    -fx-control-inner-background: #1E293B;
+    -fx-text-fill: white;
+    -fx-border-color: #475569;
+    -fx-border-radius: 4;
+    -fx-font-size: 13px;
+}
+
+.primary-btn, .secondary-btn, .export-btn, .stop-btn {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 14 8 14;
+}
+.primary-btn { -fx-background-color: #2563EB; }
+.primary-btn:hover { -fx-background-color: #3B82F6; }
+.secondary-btn { -fx-background-color: #334155; -fx-font-size: 12px; }
+.secondary-btn:hover { -fx-background-color: #475569; }
+.export-btn { -fx-background-color: #047857; -fx-font-size: 12px; }
+.export-btn:hover { -fx-background-color: #059669; }
+.stop-btn { -fx-background-color: #B91C1C; }
+.stop-btn:hover { -fx-background-color: #DC2626; }
+
+.tab-pane .tab-header-area .tab-header-background { -fx-background-color: #0F172A; }
+.tab-pane .tab-content-area {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+    -fx-border-width: 1;
+}
+.tab {
+    -fx-background-color: #1E293B;
+    -fx-padding: 8 16 8 16;
+}
+.tab .tab-label { -fx-text-fill: #94A3B8; -fx-font-weight: bold; -fx-font-size: 13.5px; }
+.tab:selected { -fx-background-color: #2563EB; }
+.tab:selected .tab-label { -fx-text-fill: white; }
+
+.alert-box { -fx-border-width: 2; -fx-border-radius: 8; -fx-background-radius: 8; }
+.alert-title { -fx-font-size: 15px; -fx-font-weight: bold; }
+.alert-sub { -fx-font-size: 12.5px; }
+
+.alert-default { -fx-background-color: #0F172A; -fx-border-color: #334155; }
+.alert-default .alert-title { -fx-text-fill: #38BDF8; }
+.alert-default .alert-sub { -fx-text-fill: #CBD5E1; }
+
+.alert-danger { -fx-background-color: #450A0A; -fx-border-color: #EF4444; }
+.alert-danger .alert-title { -fx-text-fill: #FECACA; }
+.alert-danger .alert-sub { -fx-text-fill: #FCA5A5; }
+
+.alert-safe { -fx-background-color: #064E3B; -fx-border-color: #10B981; }
+.alert-safe .alert-title { -fx-text-fill: #A7F3D0; }
+.alert-safe .alert-sub { -fx-text-fill: #D1FAE5; }
+
+.alert-warning { -fx-background-color: #451A03; -fx-border-color: #F59E0B; }
+.alert-warning .alert-title { -fx-text-fill: #FDE68A; }
+.alert-warning .alert-sub { -fx-text-fill: #FEF3C7; }
+
+.table-view {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+}
+.table-view .column-header {
+    -fx-background-color: #0F172A;
+    -fx-border-color: #334155;
+}
+.table-view .column-header .label { -fx-text-fill: #94A3B8; -fx-font-weight: bold; }
+.table-row-cell { -fx-background-color: #1E293B; -fx-cell-size: 34px; }
+.table-row-cell:odd { -fx-background-color: #172033; }
+.table-row-cell:selected { -fx-background-color: #7F1D1D; }
+.table-cell { -fx-text-fill: #F1F5F9; }
+
+/* Sửa mảng trắng của ScrollPane (khung chi tiết bên phải) */
+.scroll-pane {
+    -fx-background-color: #0F172A;
+    -fx-background: #0F172A;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #0F172A;
+}
+
+/* Sửa viền trắng và thanh kéo của SplitPane */
+.split-pane {
+    -fx-background-color: #0F172A;
+    -fx-padding: 0;
+}
+
+.split-pane > .split-pane-divider {
+    -fx-background-color: #334155;
+    -fx-padding: 0 3 0 3;
+}
+
+/* Đồng bộ luôn màu nền thanh ProgressBar cho đồng nhất Dark Mode */
+.progress-bar > .track {
+    -fx-background-color: #0F172A;
+    -fx-border-color: #334155;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: #38BDF8;
+    -fx-background-radius: 4;
+}
+
+/* Thanh Badge trạng thái API */
+.status-badge {
+    -fx-padding: 5 12 5 12;
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.status-badge-ok {
+    -fx-background-color: #064E3B;
+    -fx-border-color: #10B981;
+    -fx-text-fill: #A7F3D0;
+}
+
+.status-badge-warn {
+    -fx-background-color: #334155;
+    -fx-border-color: #64748B;
+    -fx-text-fill: #E2E8F0;
+}
